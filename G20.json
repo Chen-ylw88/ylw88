@@ -897,8 +897,8 @@
         {
           "name": "测试台",
           "urls": [
-            "rtp://239.20.0.104:2006",
-            "https://cdn.qd.je/163189/fhzw",
+            "http://14.117.226.142:4022/udp/239.77.0.85:5146",
+            "http://14.117.226.142:4022/udp/239.77.0.1:5146",
             "https://tv.ygo233.top/fengshows-chinese.flv?live=1"
           ]
         }
