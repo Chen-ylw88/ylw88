@@ -898,7 +898,7 @@
           "name": "测试台",
           "urls": [
             "rtp://239.10.0.45:1025",
-            "udp://239.10.0.111:1025",
+            "rtp://239.10.0.141:1025",
             "https://tv.ygo233.top/fengshows-chinese.flv?live=1"
           ]
         }
