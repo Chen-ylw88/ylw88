@@ -829,7 +829,7 @@
         {
           "name": "测试台",
           "urls": [
-            "http://198.204.228.26/live/hjjc.m3u8?ysp"
+            "http://125.94.244.169:7004/proxy/cctv-1.m3u8"
           ]
         }
       ]
